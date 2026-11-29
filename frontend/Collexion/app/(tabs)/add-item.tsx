@@ -1279,7 +1279,6 @@ const styles = StyleSheet.create({
   // type option styles
   typeOptions: {
     flexDirection: 'row',
-    // justifyContent: 'space-around',
     marginBottom: 10,
     borderWidth: 1,
     borderColor: 'rgba(255, 255, 255, 0.5)',
