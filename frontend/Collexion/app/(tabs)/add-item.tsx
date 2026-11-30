@@ -1317,7 +1317,7 @@ const styles = StyleSheet.create({
     paddingVertical: 7,
     paddingHorizontal: 20,
     borderRadius: 8,
-    // borderWidth: 1,
+
     // borderColor: 'rgba(255, 255, 255, 0.5)',
     alignItems: 'center',
   },
