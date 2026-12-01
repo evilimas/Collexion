@@ -135,64 +135,6 @@ const AddItem = () => {
     { id: '4', label: 'Fair' },
     { id: '5', label: 'Poor' },
   ];
-  // const radioButtonsCondition: RadioButtonProps[] = useMemo(
-  //   () => [
-  //     {
-  //       id: '0',
-  //       label: 'Unopened',
-  //       value: 'unopened',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       containerStyle: { width: 120 },
-  //     },
-  //     {
-  //       id: '1', // acts as primary key, should be unique and non-empty string
-  //       label: 'Mint',
-  //       value: 'mint',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       containerStyle: { width: 80 },
-  //     },
-  //     {
-  //       id: '2',
-  //       label: 'Like New',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       containerStyle: { width: 110 },
-  //     },
-  //     {
-  //       id: '3',
-  //       label: 'Good',
-  //       value: 'good',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       containerStyle: { width: 120 },
-  //     },
-  //     {
-  //       id: '4',
-  //       label: 'Fair',
-  //       value: 'fair',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       containerStyle: { width: 80 },
-  //     },
-  //     {
-  //       id: '5',
-  //       label: 'Poor',
-  //       value: 'poor',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       containerStyle: { width: 100 },
-  //     },
-  //   ],
-  //   [],
-  // );
 
   const radioButtonsReshell: { id: string; label: string }[] = [
     { id: '1', label: 'Yes' },
@@ -203,52 +145,6 @@ const AddItem = () => {
     { id: '1', label: 'Yes' },
     { id: '2', label: 'No' },
   ];
-  // const radioButtonsReshell: RadioButtonProps[] = useMemo(
-  //   () => [
-  //     {
-  //       id: '1', // acts as primary key, should be unique and non-empty string
-  //       label: 'Yes',
-  //       value: 'true',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       selectedBorderColor: '#42d3d3', // selected outer border
-  //     },
-  //     {
-  //       id: '2',
-  //       label: 'No',
-  //       value: 'false',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       selectedBorderColor: '#42d3d3', // selected outer border
-  //     },
-  //   ],
-  //   [],
-  // );
-  // const radioButtonsWithBox: RadioButtonProps[] = useMemo(
-  //   () => [
-  //     {
-  //       id: '1', // acts as primary key, should be unique and non-empty string
-  //       label: 'Yes',
-  //       value: 'true',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       selectedBorderColor: '#42d3d3', // selected outer border
-  //     },
-  //     {
-  //       id: '2',
-  //       label: 'No',
-  //       value: 'false',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //       selectedBorderColor: '#42d3d3', // selected outer border
-  //     },
-  //   ],
-  //   [],
-  // );
 
   const autofillMap: Record<
     string,
