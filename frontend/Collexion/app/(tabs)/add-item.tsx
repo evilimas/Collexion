@@ -13,7 +13,6 @@
 import * as ImagePicker from 'expo-image-picker';
 import { File, Paths } from 'expo-file-system';
 import { useMemo, useState } from 'react';
-import RadioGroup, { RadioButtonProps } from 'react-native-radio-buttons-group';
 import { auth, db } from '@/lib/firebase';
 import { getItemPicture } from '@/lib/item-picture';
 import AutocompleteInput from '@/components/AutocompleteInput';
@@ -91,36 +90,6 @@ const AddItem = () => {
 
   const currencyOptions: string[] = ['USD', 'EUR', 'GBP', 'NOK'];
 
-  // const radioButtons: RadioButtonProps[] = useMemo(
-  //   () => [
-  //     {
-  //       id: '1', // acts as primary key, should be unique and non-empty string
-  //       label: 'Console',
-  //       value: 'console',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-
-  //       borderSize: 2,
-  //     },
-  //     {
-  //       id: '2',
-  //       label: 'Handheld',
-  //       value: 'handheld',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //     },
-  //     {
-  //       id: '3',
-  //       label: 'Controller',
-  //       value: 'controller',
-  //       color: '#42d3d3', // selected inner circle
-  //       borderColor: '#b0b3b2', // outer border
-  //       borderSize: 2,
-  //     },
-  //   ],
-  //   [],
-  // );
   const typeOptions: { id: string; label: string }[] = [
     { id: '1', label: 'Console' },
     { id: '2', label: 'Handheld' },
@@ -507,21 +476,6 @@ const AddItem = () => {
                   </Pressable>
                 ))}
               </View>
-              {/* <View>
-                <RadioGroup
-                  layout="row"
-                  labelStyle={{
-                    color: 'white',
-                    fontSize: 17,
-                    fontWeight: 'bold',
-                    marginBottom: 1,
-                  }}
-                  radioButtons={radioButtons}
-                  onPress={setType}
-                  selectedId={type}
-                />
-              </View> */}
-
               {type === '1' && (
                 <>
                   <Text style={styles.label}>Select Console*</Text>
